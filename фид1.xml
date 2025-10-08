@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2025-10-07 15:00">
+<shop><name>finespirits</name>
+    <url>https://finespirits.pl</url>
+    <categories>
+      <category>id="1">still wine</category></category>
+      <category>id="2">sparkling wine</category>
+      <category>id="3">whisky</category>
+      <category>id="4">promo</category>
+    </categories>
+    <offers>
+    	<offer id="1" available="true">
+                <url>https://finespirits.pl/shop/minuty-m-2024/</url>
+                <price>120,00</price>
+                <currencyId>ZT</currencyId>
+                <categoryId>2</categoryId>
+                <picture>https://finespirits.pl/shop/minuty-m-2024/</picture>
+                <store>true</store>
+                <pickup>true</pickup>
+                <delivery>true</delivery>
+                <name>Minuty M 2024</name>
+                <description>Cinsault, Grenache Noir (Garnacha), Syrah (Shiraz), Tibouren</description>
+                <offer id="1" available="true">
+                <url>https://finespirits.pl/shop/domaine-g-metz-gewurztraminer-selections-de-grains-nobles-2022/</url>
+                <price>318,00</price>
+                <currencyId>ZT</currencyId>
+                <categoryId>3</categoryId>
+                <picture>https://finespirits.pl/shop/domaine-g-metz-gewurztraminer-selections-de-grains-nobles-2022/</picture>
+                <store>true</store>
+                <pickup>true</pickup>
+                <delivery>true</delivery>
+                <name>Domaine G.Metz Gewurztraminer Sélections de Grains Nobles 2022</name>
+                <description>Gewurztraminer</description>
+                 <offer id="1" available="true">
+                <url>https://finespirits.pl/shop/domaine-dolia-chiroubles-le-pont-2023/</url>
+                <price>159,00</price>
+                <currencyId>ZT</currencyId>
+                <categoryId>4</categoryId>
+                <picture>https://finespirits.pl/shop/domaine-dolia-chiroubles-le-pont-2023/</picture>
+                <store>true</store>
+                <pickup>true</pickup>
+                <delivery>true</delivery>
+                <name>Domaine D’Olia Chiroubles le Pont 2023</name>
+                <description>Gamay</description>
+                <offer id="1" available="true">
+                <url>https://finespirits.pl/shop/ramaz-nikoladze-dzvelshavi/</url>
+                <price>126,00</price>
+                <currencyId>ZT</currencyId>
+                <categoryId>5</categoryId>
+                <picture>https://finespirits.pl/shop/ramaz-nikoladze-dzvelshavi/</picture>
+                <store>true</store>
+                <pickup>true</pickup>
+                <delivery>true</delivery>
+                <name>Ramaz Nikoladze Dzvelshavi</name>
+                <description>Dzvelshavi</description>
+ </offers>
+  </shop>
+</yml_catalog>
+
+
+
+
+                
+                
+               
+               
+                
+
+                
+
